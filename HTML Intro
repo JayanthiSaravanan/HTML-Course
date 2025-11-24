@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <!--1.Creating Webpage-->
+    <head>
+        <!--2. Title-->
+        <title>
+            SSJ Enterprise
+        </title>
+        <body>
+            My first business
+<!--3.Heading--->
+<!--
+            <h1>My First Business</h1>
+            <h2>My First Business</h2>
+            <h3> My First Business</h3>
+            <h4>My First Business</h4>
+            <h5>My First Business</h5>
+            <h6>My First Business</h6>
+            -->
+<!--4.Comments
+1.You can add comments to your HTML source 
+2. Comments are not displayed by the browser, but they can help document your HTML source code.
+3.
+-->
+
+<!--5.Formatting Tags-->
+
+<b> Hardwork NeverFails</b></br> <!-- Bold text -->
+<strong> Hardwork NeverFails</strong></br> <!-- Important text -->
+<i> Hardwork NeverFails </i></br> <!-- Italic text -->
+<em> Hardwork NeverFails</em></br> <!-- Emphasized text -->
+<mark> Hardwork NeverFails</mark></br> <!-- Marked text -->
+<small> Hardwork NeverFails</small></br> <!--Smaller text -->
+<del> Hardwork NeverFails</del></br> <!-- Deleted text-->
+<ins> Hardwork NeverFails</ins></br> <!-- Inserted text-->
+5<sub> 3</sub></br> <!-- Subscript text -->
+7<sup> 4</sup></br> <!-- Superscript text -->
+<!--The End-->
+
+
+<!--6. Unordered List-->
+<!--An unordered list starts with the <ul> tag. Each list item starts with the <li> tag.
+
+The list items will be marked with bullets (small black circles) by default:  -->
+<ul>
+<li>Sachin</li><!--Step 1-->
+<li>Dhoni</li>
+<li>Virat</li>
+<li>Sehwag</li>
+<li>Sanjay</li>
+</ul>
+
+<Ul Style="list-style-type: square;">
+
+<li>Sachin</li><!--Step 2-->
+<li>Dhoni</li>
+<li>Virat</li>
+<li>Sehwag</li>
+<li>Sanjay</li>
+</Ul>
+
+<Ul Style="list-style-type: circle;">
+
+<li>Sachin</li><!--Step 3-->
+<li>Dhoni</li>
+<li>Virat</li>
+<li>Sehwag</li>
+<li>Sanjay</li>
+</Ul>
+
+<!--7. Unordered List-->
+<!--An ordered list starts with the <ol> tag. Each list item starts with the <li> tag.
+
+The list items will be marked with numbers by default:  -->
+<ol>
+<li>Sachin</li><!--Step 1-->
+<li>Dhoni</li>
+<li>Virat</li>
+<li>Sehwag</li>
+<li>Sanjay</li>
+</ol>
+<ol type ="A">
+<!--      <ol type ="a">   -->
+<!--      <ol type ="I">   -->
+<!--      <ol type ="i">   -->
+
+<li>Sachin</li><!--Step 1-->
+<li>Dhoni</li>
+<li>Virat</li>
+<li>Sehwag</li>
+<li>Sanjay</li>
+</ol>
+
+        </body>
+    </head>
+</html>
